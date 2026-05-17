@@ -1,0 +1,42 @@
+.history {
+    background: var(--color-bg);
+    padding: var(--space-xxl) 0;
+}
+
+.history-content-wrapper {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.history-title {
+    font-size: 2.5rem;
+    margin-bottom: var(--space-lg);
+    color: var(--color-primary);
+}
+
+.history-text {
+    text-align: left;
+}
+
+.history-text p {
+    font-size: 1.0625rem;
+    line-height: 1.9;
+    color: var(--color-text-light);
+    margin-bottom: var(--space-md);
+}
+
+.history-text p:last-child {
+    margin-bottom: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .history-title {
+        font-size: 2rem;
+    }
+
+    .history-text p {
+        font-size: 1rem;
+    }
+}
